@@ -33,7 +33,7 @@
 
 A curated collection of **100% FREE** courses, docs, tutorials, and projects to go from zero → full-stack developer (with DevOps skills). Built for self-taught learners, career switchers, and anyone who wants a clear path without paywalls.
 
-> **Last refreshed:** September 17, 2026 (early-morning maintenance) — full link audit (2258 unique URLs; only known hard fail remains DB-Engines SSL from this environment); retargeted FormatJS docs to formatjs.github.io after formatjs.io SSL timeouts; added CSS Flex/animations/transitions/clamp + details/summary, TypeScript handbook chapters, Node async/fs/stream/events/workers, security header refs, Redis caching/Sentinel + BullMQ, Kubernetes Pods/StatefulSets/DaemonSets/Ingress/PVs, Pro Git branching/history/hooks, HTTP/2–3 RFCs + HPBN, Stripe Payments, JSON/YAML/TOML + RegexOne, and Hugging Face Learn. Nothing previously listed was removed.
+> **Last refreshed:** December 1, 2026 (major refresh) — full link audit (2337 unique URLs; only known hard fail remains DB-Engines SSL from this environment); retargeted broken Patterns.dev/Deno Deploy/ReScript/Laravel Bootcamp/Soda/BentoML/Structurizr/Devbox/HN Jobs URLs in place; added major free batches across React/Next.js App Router, Tailwind v4 + shadcn, Vite/CSS performance, TypeScript modules, Node/Bun/Deno/Hono, Drizzle/Prisma/tRPC, Auth.js/Better Auth/Clerk/Supabase/passkeys, OWASP + SLSA supply-chain, AI SDK/agents + LangChain/LlamaIndex/MCP, Cloudflare/Vercel/Fly/Railway/Neon, Kubernetes Gateway/Helm/Terraform, OpenTelemetry/Prometheus/Grafana, testing tooling, and more 12-factor chapters. Nothing previously listed was removed.
 
 ### Why this repo?
 | | |
@@ -283,6 +283,10 @@ flowchart LR
 | [JavaScript.info — Async](https://javascript.info/async) | 📖 Tutorial | Promises, async/await, and microtasks |
 | [JavaScript.info — Modules](https://javascript.info/modules) | 📖 Tutorial | ES modules in depth |
 | [JavaScript.info — Network](https://javascript.info/network) | 📖 Tutorial | Fetch, forms, and networking in the browser |
+| [JavaScript.info — Advanced functions](https://javascript.info/advanced-functions) | 📖 Tutorial | Closures, decorators, and function object features |
+| [JavaScript.info — UI](https://javascript.info/ui) | 📖 Tutorial | Browser events, forms, and UI interactions |
+| [JavaScript.info — Frames & windows](https://javascript.info/frames-and-windows) | 📖 Tutorial | Popups, iframes, and cross-window messaging |
+| [JavaScript.info — Binary data](https://javascript.info/binary) | 📖 Tutorial | ArrayBuffer, Blob, FileReader, and encodings |
 | [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) | 📚 Documentation | Official language guide covering core JS concepts |
 | [MDN Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) | 📚 Documentation | Promise API reference and patterns |
 | [Using promises (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) | 📖 Guide | Promises composition, chaining, and error handling |
@@ -307,8 +311,8 @@ flowchart LR
 | [30 Days of JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | 🏆 Challenge | 30-day JavaScript programming challenge |
 | [JavaScript30](https://javascript30.com/) | 🎓 Course | 30 free vanilla JS build projects by Wes Bos |
 | [web.dev Learn JavaScript](https://web.dev/learn/javascript) | 🎓 Course | Modern JavaScript course by Google |
-| [Patterns.dev](https://www.patterns.dev/) | 📚 Guide | Modern web app design and rendering patterns |
-| [React Server Components (Patterns.dev)](https://www.patterns.dev/react/react-server-components) | 📖 Guide | RSC mental model and patterns |
+| [Rendering on the Web (web.dev)](https://web.dev/articles/rendering-on-the-web) | 📚 Guide | SSR, CSR, static, and progressive rendering patterns |
+| [Next.js Composition Patterns](https://nextjs.org/docs/app/building-your-application/rendering/composition-patterns) | 📖 Guide | Server/Client Component composition patterns |
 | [33 JS Concepts](https://github.com/leonardomso/33-js-concepts) | 📋 Guide | 33 concepts every JavaScript developer should know |
 
 ### <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="20" height="20" /> TypeScript
@@ -332,6 +336,8 @@ flowchart LR
 | [Conditional Types](https://www.typescriptlang.org/docs/handbook/2/conditional-types.html) | 📖 Tutorial | Types that select from alternatives based on conditions |
 | [Declaration Do's and Don'ts](https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html) | 📋 Guide | Common pitfalls when writing `.d.ts` files |
 | [TypeScript Generics](https://www.typescriptlang.org/docs/handbook/2/generics.html) | 📖 Tutorial | Write reusable, type-safe components and functions |
+| [TypeScript Modules Reference](https://www.typescriptlang.org/docs/handbook/modules/reference.html) | 📚 Documentation | ESM/CJS interop and modern module patterns |
+| [TypeScript 5.7 Release Notes](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-5-7.html) | 📰 Article | Notable language and tooling improvements |
 | [Declaration Files](https://www.typescriptlang.org/docs/handbook/declaration-files/introduction.html) | 📖 Tutorial | Authoring `.d.ts` files for JavaScript libraries |
 
 ### <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="20" height="20" /> Frontend Frameworks
@@ -345,6 +351,8 @@ flowchart LR
 | [useOptimistic](https://react.dev/reference/react/useOptimistic) | 📚 Documentation | Optimistic UI updates during async transitions |
 | [useActionState](https://react.dev/reference/react/useActionState) | 📚 Documentation | Manage form/action state with React Actions |
 | [use](https://react.dev/reference/react/use) | 📚 Documentation | Read resources (promises/context) in render |
+| [useEffectEvent](https://react.dev/reference/react/useEffectEvent) | 📚 Documentation | Separate event logic from Effect reactive dependencies |
+| [ViewTransition](https://react.dev/reference/react/ViewTransition) | 📚 Documentation | Animate UI updates with the View Transitions API |
 | [Activity](https://react.dev/reference/react/Activity) | 📚 Documentation | Hide and restore UI state without unmounting |
 | [React 19 Blog](https://react.dev/blog/2024/12/05/react-19) | 📰 Article | What's new in React 19 |
 | [React Server Components](https://react.dev/reference/rsc/server-components) | 📚 Documentation | Components that render on the server |
@@ -369,6 +377,12 @@ flowchart LR
 | [Next.js Routing](https://nextjs.org/docs/app/building-your-application/routing) | 📚 Documentation | App Router file-system routing fundamentals |
 | [Next.js Data Fetching](https://nextjs.org/docs/app/building-your-application/data-fetching) | 📚 Documentation | Fetching, caching, and revalidating data |
 | [Next.js Caching](https://nextjs.org/docs/app/building-your-application/caching) | 📚 Documentation | Request Memoization, Data Cache, Full Route Cache, and Router Cache |
+| [Next.js Getting Started](https://nextjs.org/docs/app/getting-started) | 🚀 Quick Start | Official App Router getting-started path |
+| [`use server` directive](https://nextjs.org/docs/app/api-reference/directives/use-server) | 📚 Documentation | Mark server-only functions and Server Actions |
+| [`use client` directive](https://nextjs.org/docs/app/api-reference/directives/use-client) | 📚 Documentation | Opt into Client Components at the file boundary |
+| [Next.js Authentication](https://nextjs.org/docs/app/guides/authentication) | 📖 Guide | Auth patterns for App Router apps |
+| [Next.js Data Security](https://nextjs.org/docs/app/guides/data-security) | 📋 Guide | Keep secrets and sensitive data off the client |
+| [Turbopack config](https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack) | 📚 Documentation | Configure Turbopack in `next.config` |
 | [Next.js after()](https://nextjs.org/docs/app/api-reference/functions/after) | 📚 Documentation | Schedule work after a response finishes streaming |
 | [Turbopack](https://nextjs.org/docs/app/api-reference/turbopack) | 📚 Documentation | Incremental bundler integrated with Next.js |
 | [Astro Docs](https://docs.astro.build/) | 📚 Documentation | Content-focused web framework with islands architecture |
@@ -394,6 +408,9 @@ flowchart LR
 | [Hey API openapi-ts](https://github.com/hey-api/openapi-ts) | 🛠️ Tool | OpenAPI to TypeScript codegen ecosystem |
 | [Swagger UI](https://github.com/swagger-api/swagger-ui) | 🛠️ Tool | Interactive OpenAPI/Swagger documentation UI |
 | [Vite Guide](https://vite.dev/guide/) | 📖 Guide | Next-generation frontend build tool |
+| [Vite Features](https://vite.dev/guide/features) | 📚 Documentation | HMR, TypeScript, CSS, and framework features |
+| [CSS Almanac](https://css-tricks.com/almanac/) | 📋 Reference | CSS properties and selectors reference |
+| [content-visibility (web.dev)](https://web.dev/articles/content-visibility) | 📖 Article | Skip rendering offscreen content for faster loads |
 | [Farm Docs](https://www.farmfe.org/docs/quick-start) | 📚 Documentation | Extremely fast Vite-compatible web build tool written in Rust |
 | [Rolldown](https://rolldown.rs/) | 📚 Documentation | Rust-based JavaScript bundler (Vite's future bundler) |
 | [Rspack](https://rspack.dev/guide/start/introduction) | 📚 Documentation | Fast Rust-based bundler compatible with the Webpack ecosystem |
@@ -405,7 +422,13 @@ flowchart LR
 | [Module Federation](https://module-federation.io/) | 📚 Documentation | Share code between independently deployed apps |
 | [Import maps (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script/type/importmap) | 📚 Documentation | Control browser module resolution without a bundler |
 | [Tailwind CSS Docs](https://tailwindcss.com/docs) | 📚 Documentation | Utility-first CSS framework |
+| [Tailwind + Vite](https://tailwindcss.com/docs/installation/using-vite) | 🚀 Quick Start | Install Tailwind CSS with Vite |
+| [Styling with utilities](https://tailwindcss.com/docs/styling-with-utility-classes) | 📖 Guide | Core Tailwind utility-first workflow |
+| [Tailwind Theme](https://tailwindcss.com/docs/theme) | 📚 Documentation | Customize design tokens in Tailwind CSS v4 |
+| [Tailwind Upgrade Guide](https://tailwindcss.com/docs/upgrade-guide) | 📖 Guide | Migrate projects to the latest Tailwind CSS |
 | [shadcn/ui Docs](https://ui.shadcn.com/docs) | 📚 Documentation | Accessible component patterns built with Radix and Tailwind |
+| [shadcn/ui Installation](https://ui.shadcn.com/docs/installation) | 🚀 Quick Start | Add shadcn/ui to Vite, Next.js, and more |
+| [shadcn Button](https://ui.shadcn.com/docs/components/button) | 📚 Documentation | Example component anatomy and variants |
 | [daisyUI](https://daisyui.com/docs/) | 📚 Documentation | Tailwind CSS component library with semantic class names |
 | [Flowbite](https://flowbite.com/docs/getting-started/introduction/) | 📚 Documentation | Tailwind CSS component library and design system |
 | [Park UI](https://park-ui.com/docs) | 📚 Documentation | Beautifully designed components built with Ark UI and Panda CSS |
@@ -526,6 +549,8 @@ flowchart LR
 | [Node.js Stream](https://nodejs.org/api/stream.html) | 📚 Documentation | Readable/writable streams in Node.js |
 | [Node.js Events](https://nodejs.org/api/events.html) | 📚 Documentation | EventEmitter and the events module |
 | [Worker Threads](https://nodejs.org/api/worker_threads.html) | 📚 Documentation | Parallel JavaScript execution in Node.js |
+| [Node.js SQLite](https://nodejs.org/api/sqlite.html) | 📚 Documentation | Built-in `node:sqlite` module |
+| [Express Generator](https://expressjs.com/en/starter/generator.html) | 🛠️ Tool | Quickly scaffold an Express application |
 | [Node.js Test Runner](https://nodejs.org/api/test.html) | 📚 Documentation | Built-in `node:test` module |
 | [Single Executable Apps](https://nodejs.org/api/single-executable-applications.html) | 📚 Documentation | Bundle Node apps into a single binary |
 | [Permission Model](https://nodejs.org/api/permissions.html) | 📚 Documentation | Restrict runtime access to FS/network/etc. |
@@ -542,6 +567,7 @@ flowchart LR
 | [NestJS Controllers](https://docs.nestjs.com/controllers) | 📚 Documentation | Routing and request handling in NestJS |
 | [NestJS Providers](https://docs.nestjs.com/providers) | 📚 Documentation | Dependency injection and services in NestJS |
 | [Hono Docs](https://hono.dev/docs/) | 📚 Documentation | Ultrafast web framework for the Edges |
+| [Hono Getting Started](https://hono.dev/docs/getting-started/basic) | 🚀 Quick Start | Build a first Hono app |
 | [Hono RPC](https://hono.dev/docs/guides/rpc) | 📚 Documentation | End-to-end type-safe client for Hono APIs |
 | [Elysia](https://elysiajs.com/quick-start.html) | 📚 Documentation | Ergonomic TypeScript framework for Bun |
 | [Elysia Eden](https://elysiajs.com/eden/overview.html) | 📚 Documentation | End-to-end type-safe client for Elysia |
@@ -550,6 +576,8 @@ flowchart LR
 | [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices) | 📋 Guide | Comprehensive Node.js best practices |
 | [The Odin Project - NodeJS](https://www.theodinproject.com/paths/full-stack-javascript) | 🎓 Course | Full-stack JavaScript path including Node |
 | [Bun Docs](https://bun.sh/docs) | 📚 Documentation | Fast all-in-one JavaScript runtime and toolkit |
+| [Bun APIs](https://bun.sh/docs/runtime/bun-apis) | 📚 Documentation | Runtime APIs unique to Bun |
+| [Bun Test](https://bun.sh/docs/test) | 📚 Documentation | Built-in Jest-compatible test runner |
 | [Bun Runtime](https://bun.com/docs/runtime) | 📚 Documentation | Bun runtime APIs and Node.js compatibility |
 | [JSR Docs](https://jsr.io/docs/introduction) | 📚 Documentation | Modern JavaScript registry with TypeScript-first packages |
 | [AdonisJS Docs](https://docs.adonisjs.com/) | 📚 Documentation | TypeScript-first Node.js web framework |
@@ -560,8 +588,10 @@ flowchart LR
 | [Objection.js](https://vincit.github.io/objection.js/) | 📚 Documentation | SQL-friendly ORM built on Knex |
 | [Typegoose](https://typegoose.github.io/typegoose/) | 📚 Documentation | Define Mongoose models with TypeScript classes |
 | [Deno Docs](https://docs.deno.com/) | 📚 Documentation | Modern secure TypeScript-first runtime |
+| [Deno Runtime](https://docs.deno.com/runtime/) | 📚 Documentation | Deno runtime fundamentals |
+| [Deno TypeScript](https://docs.deno.com/runtime/fundamentals/typescript/) | 📖 Guide | First-class TypeScript support in Deno |
 | [Deno Learn](https://deno.com/learn) | 🎓 Courses | Official Deno learning resources and tutorials |
-| [Deno Deploy](https://docs.deno.com/deploy/manual/) | ☁️ Platform | Globally distributed TypeScript serverless |
+| [Deno Deploy](https://docs.deno.com/deploy/getting_started/) | ☁️ Platform | Globally distributed TypeScript serverless |
 | [pnpm Installation](https://pnpm.io/installation) | 📚 Documentation | Fast, disk-efficient package manager |
 
 ### <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="20" height="20" /> Python
@@ -582,6 +612,7 @@ flowchart LR
 | [Django Queries](https://docs.djangoproject.com/en/stable/topics/db/queries/) | 📚 Documentation | Making queries with the Django ORM |
 | [Django Async Support](https://docs.djangoproject.com/en/stable/topics/async/) | 📚 Documentation | Asynchronous views, middleware, and ORM usage |
 | [FastAPI Tutorial](https://fastapi.tiangolo.com/tutorial/) | 📖 Tutorial | Modern Python API development |
+| [FastAPI First Steps](https://fastapi.tiangolo.com/tutorial/first-steps/) | 🚀 Quick Start | Create your first FastAPI path operation |
 | [Django Ninja](https://django-ninja.dev/) | 📚 Documentation | Fast Django REST framework inspired by FastAPI |
 | [Litestar Docs](https://docs.litestar.dev/latest/) | 📚 Documentation | High-performance ASGI API framework for Python |
 | [NiceGUI Docs](https://nicegui.io/documentation) | 📚 Documentation | Build web UIs in Python with minimal effort |
@@ -622,6 +653,7 @@ flowchart LR
 | Resource | Type | Description |
 |----------|------|-------------|
 | [The Rust Programming Language](https://doc.rust-lang.org/book/) | 📚 Book | Official Rust book (free online) |
+| [Rust Book — Web Server Project](https://doc.rust-lang.org/book/ch20-00-final-project-a-web-server.html) | 📖 Tutorial | Multithreaded web server final project |
 | [Zig Learn](https://ziglang.org/learn/) | 📚 Documentation | Simple language for maintaining robust software |
 | [Gleam Book](https://gleam.run/book/) | 📚 Book | Type-safe language for the Erlang VM |
 | [Gleam Documentation](https://gleam.run/documentation/) | 📚 Documentation | Official Gleam language and tooling docs |
@@ -638,7 +670,7 @@ flowchart LR
 | [Mojo Manual](https://docs.modular.com/mojo/manual/) | 📚 Documentation | Python-compatible language for AI systems programming |
 | [Raku Docs](https://docs.raku.org/) | 📚 Documentation | Multi-paradigm language (formerly Perl 6) |
 | [PureScript Book](https://book.purescript.org/) | 📚 Book | Strongly-typed functional programming for the web |
-| [ReScript Docs](https://rescript-lang.org/docs/manual/latest/introduction) | 📚 Documentation | Fast, typed language that compiles to readable JavaScript |
+| [ReScript Docs](https://rescript-lang.org/docs/manual/v12.0.0/introduction) | 📚 Documentation | Fast, typed language that compiles to readable JavaScript |
 | [Roc Tutorial](https://www.roc-lang.org/tutorial) | 📖 Tutorial | Friendly functional language for building fast, reliable software |
 
 ### <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="20" height="20" /> Go
@@ -649,6 +681,7 @@ flowchart LR
 | [Go Learn](https://go.dev/learn/) | 🎓 Courses | Official curated Go learning paths and tutorials |
 | [Effective Go](https://go.dev/doc/effective_go) | 📋 Guide | Tips for writing clear Go code |
 | [Go Getting Started](https://go.dev/doc/tutorial/getting-started) | 🚀 Quick Start | Install Go and write a first module |
+| [Go Web Service with Gin](https://go.dev/doc/tutorial/web-service-gin) | 📖 Tutorial | Build a JSON API with Gin |
 | [Managing Go Dependencies](https://go.dev/doc/modules/managing-dependencies) | 📖 Guide | Add, upgrade, and tidy module dependencies |
 | [Chi Docs](https://go-chi.io/#/pages/intro) | 📚 Documentation | Lightweight, idiomatic Go HTTP router |
 | [Echo Docs](https://echo.labstack.com/docs/) | 📚 Documentation | High-performance Go web framework |
@@ -712,7 +745,7 @@ flowchart LR
 | [PHP Manual](https://www.php.net/manual/en/) | 📚 Documentation | Official PHP language reference |
 | [PHP The Right Way](https://phptherightway.com/) | 📖 Guide | Modern PHP best practices |
 | [Laravel Docs](https://laravel.com/docs) | 📚 Documentation | Popular PHP web application framework |
-| [Laravel Bootcamp](https://bootcamp.laravel.com/) | 🎓 Course | Official hands-on Laravel tutorial |
+| [30 Days to Learn Laravel](https://laracasts.com/series/30-days-to-learn-laravel-11) | 🎓 Course | Free Laracasts series for learning modern Laravel |
 | [Symfony Docs](https://symfony.com/doc/current/index.html) | 📚 Documentation | Reusable PHP components and full-stack framework |
 | [Create your own PHP framework (Symfony)](https://symfony.com/doc/current/create_framework/index.html) | 📖 Tutorial | Learn PHP frameworks by building one with Symfony components |
 | [Laravel Installation](https://laravel.com/docs/installation) | 📖 Guide | Official Laravel installation and first-project setup |
@@ -821,6 +854,8 @@ flowchart LR
 | [Supabase Realtime](https://supabase.com/docs/guides/realtime) | 📚 Documentation | Broadcast, presence, and postgres changes |
 | [Supabase Storage](https://supabase.com/docs/guides/storage) | 📚 Documentation | Object storage with access policies |
 | [Prisma Docs](https://www.prisma.io/docs) | 📚 Documentation | Next-generation Node.js / TypeScript ORM |
+| [Prisma Client CRUD](https://www.prisma.io/docs/orm/prisma-client/queries/crud) | 📖 Guide | Create, read, update, and delete with Prisma Client |
+| [Prisma Migrate](https://www.prisma.io/docs/orm/prisma-migrate/getting-started) | 🚀 Quick Start | Schema migrations with Prisma Migrate |
 | [sqlc Docs](https://docs.sqlc.dev/en/latest/) | 📚 Documentation | Generate type-safe Go code from SQL |
 | [SQLx](https://docs.rs/sqlx/latest/sqlx/) | 📚 Documentation | Async SQL toolkit for Rust |
 | [Diesel Guides](https://diesel.rs/guides/getting-started/) | 📖 Guides | Safe, extensible ORM and query builder for Rust |
@@ -830,6 +865,8 @@ flowchart LR
 | [MyBatis Getting Started](https://mybatis.org/mybatis-3/getting-started.html) | 📚 Documentation | SQL mapping framework for Java |
 | [Prisma Studio](https://www.prisma.io/docs/orm/tools/prisma-studio) | 🛠️ Tool | Visual editor for Prisma data |
 | [Drizzle ORM Docs](https://orm.drizzle.team/docs/overview) | 📚 Documentation | Lightweight TypeScript ORM |
+| [Drizzle + Postgres](https://orm.drizzle.team/docs/get-started/postgresql-new) | 🚀 Quick Start | Get started with Drizzle and PostgreSQL |
+| [Drizzle Relational Queries](https://orm.drizzle.team/docs/rqb) | 📚 Documentation | Query related data with the relational query API |
 | [Drizzle Studio](https://orm.drizzle.team/drizzle-studio/overview) | 🛠️ Tool | Browse and edit Drizzle database data |
 | [Kysely](https://kysely.dev/) | 📚 Documentation | Type-safe SQL query builder for TypeScript |
 | [TypeORM](https://typeorm.io/) | 📚 Documentation | ORM for TypeScript and JavaScript |
@@ -992,7 +1029,7 @@ flowchart LR
 | [Apache Kylin](https://kylin.apache.org/) | 📚 Documentation | Extreme OLAP engine for big data analytics |
 | [Apache Atlas](https://atlas.apache.org/) | 📚 Documentation | Metadata management and data governance for Hadoop |
 | [Marquez](https://marquezproject.github.io/marquez/) | 📚 Documentation | Open-source metadata service for data lineage collection |
-| [Soda CL](https://docs.soda.io/soda-cl/soda-cl-overview.html) | 📚 Documentation | Data quality checks as code for pipelines and warehouses |
+| [Soda Core](https://github.com/sodadata/soda-core) | 📚 Documentation | Data quality checks as code for pipelines and warehouses |
 | [Elementary Docs](https://docs.elementary-data.com/) | 📚 Documentation | Data observability for dbt projects |
 | [whylogs](https://whylogs.readthedocs.io/) | 📚 Documentation | Open-source data logging for ML and data quality |
 | [Evidently Docs](https://docs.evidentlyai.com/) | 📚 Documentation | Open-source ML and data quality monitoring |
@@ -1030,6 +1067,7 @@ flowchart LR
 | [Fern Docs](https://www.buildwithfern.com/learn) | 📚 Documentation | Define APIs and generate SDKs/docs |
 | [webhooks.fyi](https://webhooks.fyi/) | 📖 Guide | Complete guide to webhooks |
 | [tRPC Docs](https://trpc.io/docs) | 📚 Documentation | End-to-end typesafe APIs for TypeScript |
+| [tRPC Quickstart](https://trpc.io/docs/quickstart) | 🚀 Quick Start | End-to-end typesafe APIs in minutes |
 | [Zod Documentation](https://zod.dev/) | 📚 Documentation | TypeScript-first schema validation |
 | [Valibot](https://valibot.dev/guides/introduction/) | 📚 Documentation | Modular TypeScript schema library |
 | [ArkType](https://arktype.io/docs/intro) | 📚 Documentation | TypeScript's 1:1 validator |
@@ -1158,6 +1196,9 @@ flowchart LR
 | [Docker Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html) | 📋 Cheat Sheet | Harden Docker containers and hosts |
 | [Kubernetes Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Kubernetes_Security_Cheat_Sheet.html) | 📋 Cheat Sheet | Secure Kubernetes clusters and workloads |
 | [REST Assessment Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Assessment_Cheat_Sheet.html) | 📋 Cheat Sheet | Checklist for assessing REST API security |
+| [Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) | 📋 Cheat Sheet | Enforce access control correctly |
+| [Software Supply Chain Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html) | 📋 Cheat Sheet | Protect build and dependency pipelines |
+| [SLSA Levels](https://slsa.dev/spec/v1.0/levels) | 📋 Specification | Supply-chain security maturity levels |
 | [MDN XSS](https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS) | 📚 Documentation | Cross-site scripting attacks explained |
 | [MDN CSRF](https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF) | 📚 Documentation | Cross-site request forgery attacks explained |
 | [MDN Clickjacking](https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Clickjacking) | 📚 Documentation | UI redress / clickjacking attacks explained |
@@ -1189,7 +1230,11 @@ flowchart LR
 | Resource | Type | Description |
 |----------|------|-------------|
 | [Auth.js](https://authjs.dev/getting-started) | 📚 Documentation | Authentication for the Web (NextAuth successor) |
+| [Auth.js Installation](https://authjs.dev/getting-started/installation) | 🚀 Quick Start | Install Auth.js in your framework |
 | [Better Auth](https://www.better-auth.com/docs/introduction) | 📚 Documentation | Framework-agnostic TypeScript auth framework |
+| [Better Auth Basic Usage](https://www.better-auth.com/docs/basic-usage) | 📖 Guide | Email/password and session basics |
+| [Clerk Next.js Quickstart](https://clerk.com/docs/quickstarts/nextjs) | 🚀 Quick Start | Add Clerk auth to a Next.js app |
+| [Supabase Auth + Next.js](https://supabase.com/docs/guides/auth/server-side/nextjs) | 📖 Guide | Server-side Supabase Auth with App Router |
 | [OAuth 2.0](https://oauth.net/2/) | 📋 Specification | Core OAuth 2.0 resources and guides |
 | [JWT Introduction](https://jwt.io/introduction) | 📖 Guide | How JSON Web Tokens work |
 | [Passkeys](https://passkeys.dev/) | 📚 Documentation | Modern passwordless authentication |
@@ -1307,6 +1352,7 @@ flowchart LR
 | [StatefulSets](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) | 📚 Documentation | Manage stateful applications with stable identities |
 | [DaemonSets](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) | 📚 Documentation | Run a pod on all (or some) nodes |
 | [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) | 📚 Documentation | HTTP(S) routing into the cluster |
+| [Gateway API](https://kubernetes.io/docs/concepts/services-networking/gateway/) | 📚 Documentation | Next-generation Kubernetes service networking |
 | [Persistent Volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) | 📚 Documentation | Cluster storage abstraction for pods |
 | [Services](https://kubernetes.io/docs/concepts/services-networking/service/) | 📚 Documentation | Expose applications inside and outside the cluster |
 | [ConfigMaps](https://kubernetes.io/docs/concepts/configuration/configmap/) | 📚 Documentation | Inject non-sensitive configuration into pods |
@@ -1336,6 +1382,7 @@ flowchart LR
 | [Helm Docs](https://helm.sh/docs/) | 📚 Documentation | Kubernetes package manager |
 | [Helm Quickstart](https://helm.sh/docs/intro/quickstart/) | 🚀 Quick Start | Install Helm and deploy your first chart |
 | [Helm Chart Template Guide](https://helm.sh/docs/chart_template_guide/getting_started/) | 📖 Guide | Author Helm chart templates |
+| [Helm Chart Best Practices](https://helm.sh/docs/chart_best_practices/) | 📋 Guide | Conventions for maintainable Helm charts |
 | [Kustomize](https://kubectl.docs.kubernetes.io/references/kustomize/) | 📚 Documentation | Kubernetes native configuration management |
 | [Argo CD](https://argo-cd.readthedocs.io/en/stable/) | 📚 Documentation | Declarative GitOps continuous delivery |
 | [Flux Docs](https://fluxcd.io/flux/) | 📚 Documentation | GitOps toolkit for Kubernetes continuous delivery |
@@ -1391,6 +1438,7 @@ flowchart LR
 | Resource | Type | Description |
 |----------|------|-------------|
 | [Prometheus Documentation](https://prometheus.io/docs/) | 📚 Documentation | Open-source monitoring system |
+| [Prometheus Getting Started](https://prometheus.io/docs/prometheus/latest/getting_started/) | 🚀 Quick Start | Install Prometheus and scrape a first target |
 | [Prometheus Metric Naming](https://prometheus.io/docs/practices/naming/) | 📋 Guide | Best practices for metric and label names |
 | [Prometheus Alerting](https://prometheus.io/docs/practices/alerting/) | 📋 Guide | Alerting practices and antipatterns |
 | [VictoriaMetrics Docs](https://docs.victoriametrics.com/) | 📚 Documentation | Fast, cost-efficient time series database and monitoring |
@@ -1446,6 +1494,8 @@ flowchart LR
 | [OpenTelemetry Metrics](https://opentelemetry.io/docs/concepts/signals/metrics/) | 📚 Documentation | Metrics signals and instruments |
 | [OpenTelemetry Logs](https://opentelemetry.io/docs/concepts/signals/logs/) | 📚 Documentation | Logging signals in OpenTelemetry |
 | [OpenTelemetry Zero-code](https://opentelemetry.io/docs/zero-code/) | 📖 Guide | Auto-instrument applications with little to no code changes |
+| [OpenTelemetry JS (Node)](https://opentelemetry.io/docs/languages/js/getting-started/nodejs/) | 🚀 Quick Start | Instrument Node.js apps with OpenTelemetry |
+| [OpenTelemetry Python](https://opentelemetry.io/docs/languages/python/getting-started/) | 🚀 Quick Start | Instrument Python apps with OpenTelemetry |
 | [Grafana Alloy](https://grafana.com/docs/alloy/latest/) | 📚 Documentation | OpenTelemetry Collector distribution with Prometheus pipelines |
 | [Prometheus Operator](https://prometheus-operator.dev/) | 📚 Documentation | Manage Prometheus monitoring stacks on Kubernetes |
 | [The Twelve-Factor App](https://12factor.net/) | 📋 Guide | Methodology for building SaaS apps |
@@ -1455,6 +1505,9 @@ flowchart LR
 | [12-Factor Backing Services](https://12factor.net/backing-services) | 📋 Guide | Treat backing services as attached resources |
 | [12-Factor Build, Release, Run](https://12factor.net/build-release-run) | 📋 Guide | Strictly separate build and run stages |
 | [12-Factor Dev/Prod Parity](https://12factor.net/dev-prod-parity) | 📋 Guide | Keep development, staging, and production similar |
+| [12-Factor Port Binding](https://12factor.net/port-binding) | 📋 Guide | Export services via port binding |
+| [12-Factor Logs](https://12factor.net/logs) | 📋 Guide | Treat logs as event streams |
+| [12-Factor Admin Processes](https://12factor.net/admin-processes) | 📋 Guide | Run admin/management tasks as one-off processes |
 | [Continuous Integration (Fowler)](https://martinfowler.com/articles/continuousIntegration.html) | 📰 Article | Classic essay defining continuous integration |
 | [Continuous Delivery (Fowler)](https://martinfowler.com/bliki/ContinuousDelivery.html) | 📰 Article | Continuous delivery explained |
 | [Feature Toggles (Fowler)](https://martinfowler.com/articles/feature-toggles.html) | 📰 Article | Feature flag patterns and trade-offs |
@@ -1541,6 +1594,7 @@ flowchart LR
 | [Terraform AWS Get Started](https://developer.hashicorp.com/terraform/tutorials/aws-get-started) | 🚀 Quick Start | Provision AWS infrastructure with Terraform |
 | [Terraform Resources](https://developer.hashicorp.com/terraform/language/resources/syntax) | 📚 Documentation | Resource blocks and configuration syntax |
 | [Terraform Variables](https://developer.hashicorp.com/terraform/language/values/variables) | 📚 Documentation | Input variables for reusable modules |
+| [Terraform Configuration Language](https://developer.hashicorp.com/terraform/tutorials/configuration-language) | 🎓 Tutorials | HCL syntax, resources, and expressions |
 | [Terraform Outputs](https://developer.hashicorp.com/terraform/language/values/outputs) | 📚 Documentation | Export values from modules and root configs |
 | [Dagger Docs](https://docs.dagger.io/) | 📚 Documentation | Programmable CI/CD pipelines as code |
 | [Earthly Docs](https://docs.earthly.dev/) | 📚 Documentation | Repeatable builds with Dockerfile-like syntax |
@@ -1595,6 +1649,8 @@ flowchart LR
 | [Plotly Dash Tutorial](https://dash.plotly.com/tutorial) | 📖 Tutorial | Build analytical web applications |
 | [Apache Superset](https://superset.apache.org/) | 🛠️ Tool | Modern data exploration platform |
 | [Grafana Fundamentals](https://grafana.com/docs/grafana/latest/getting-started/) | 🎓 Course | Official Grafana getting-started path (tutorials hub may block some networks) |
+| [Grafana Fundamentals Tutorial](https://grafana.com/tutorials/grafana-fundamentals/) | 🎓 Tutorial | Hands-on Grafana dashboards and alerts |
+| [Grafana Dashboards Docs](https://grafana.com/docs/grafana/latest/dashboards/) | 📚 Documentation | Create and manage Grafana dashboards |
 | [Grafana Dashboards](https://grafana.com/docs/grafana/latest/visualizations/dashboards/) | 📚 Documentation | Build and manage Grafana dashboards |
 | [Grafana Alerting](https://grafana.com/docs/grafana/latest/alerting/) | 📚 Documentation | Unified alerting in Grafana |
 | [Plotly.js](https://plotly.com/javascript/) | 📚 Documentation | Interactive charting library for the browser |
@@ -1692,6 +1748,13 @@ flowchart LR
 | [MLflow Documentation](https://mlflow.org/docs/latest/index.html) | 📚 Documentation | ML lifecycle management |
 | [Weights & Biases](https://docs.wandb.ai/) | 📚 Documentation | Experiment tracking and visualization |
 | [Vercel AI SDK](https://ai-sdk.dev/docs/introduction) | 📚 Documentation | TypeScript toolkit for building AI-powered apps |
+| [AI SDK Getting Started](https://ai-sdk.dev/docs/getting-started) | 🚀 Quick Start | Build your first AI-powered TypeScript app |
+| [AI SDK Agents](https://ai-sdk.dev/docs/agents/overview) | 📚 Documentation | Build tool-using agents with the AI SDK |
+| [Vercel AI SDK Docs](https://sdk.vercel.ai/docs/introduction) | 📚 Documentation | Alternative entry to the AI SDK documentation |
+| [OpenAI Agents Guide](https://platform.openai.com/docs/guides/agents) | 📖 Guide | Build agents with the OpenAI platform |
+| [Claude Agents & Tools](https://docs.claude.com/en/docs/agents-and-tools/overview) | 📚 Documentation | Tools, computer use, and agent patterns with Claude |
+| [LangChain Intro (Python)](https://python.langchain.com/docs/introduction/) | 📖 Guide | Python LangChain introduction |
+| [LlamaIndex Starter](https://docs.llamaindex.ai/en/stable/getting_started/starter_example/) | 🚀 Quick Start | Build a first LlamaIndex RAG example |
 | [Prompt Engineering Guide](https://www.promptingguide.ai/) | 📖 Guide | Free comprehensive prompt engineering resource |
 | [Prompting Techniques](https://www.promptingguide.ai/techniques) | 📖 Guide | Chain-of-thought, ReAct, RAG, and other prompting patterns |
 | [OpenAI Prompt Engineering](https://platform.openai.com/docs/guides/prompt-engineering) | 📖 Guide | Official OpenAI prompting strategies |
@@ -1754,7 +1817,7 @@ flowchart LR
 | [MLOps Specialization](https://www.coursera.org/specializations/machine-learning-engineering-for-production-mlops) | 🎓 Course | DeepLearning.AI MLOps course (audit for free) |
 | [DVC Documentation](https://dvc.org/doc) | 📚 Documentation | Data version control for ML |
 | [Kubeflow Documentation](https://www.kubeflow.org/docs/) | 📚 Documentation | ML workflows on Kubernetes |
-| [BentoML Documentation](https://docs.bentoml.com/en/latest/) | 📚 Documentation | Model serving framework |
+| [BentoML Documentation](https://github.com/bentoml/BentoML) | 📚 Documentation | Model serving framework |
 | [Seldon Documentation](https://docs.seldon.ai/) | 📚 Documentation | ML model deployment platform |
 | [Flyte Docs](https://docs.flyte.org/) | 📚 Documentation | Kubernetes-native workflow orchestration for data and ML |
 | [ZenML Docs](https://docs.zenml.io/) | 📚 Documentation | Extensible MLOps framework for reproducible pipelines |
@@ -1799,6 +1862,8 @@ flowchart LR
 | Resource | Type | Description |
 |----------|------|-------------|
 | [Model Context Protocol](https://modelcontextprotocol.io/) | 📚 Documentation | Open standard for connecting AI assistants to tools and data |
+| [MCP Introduction](https://modelcontextprotocol.io/introduction) | 📖 Guide | Conceptual introduction to MCP |
+| [MCP Getting Started](https://modelcontextprotocol.io/docs/getting-started/intro) | 🚀 Quick Start | Connect hosts, clients, and servers |
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | 📋 Repository | Reference and community MCP server implementations |
 | [MCP Inspector](https://github.com/modelcontextprotocol/inspector) | 🛠️ Tool | Visual debugger for MCP servers |
 | [AGENTS.md](https://agents.md/) | 📋 Guide | Open format for guiding coding agents in repositories |
@@ -1810,7 +1875,7 @@ flowchart LR
 | [Continue Docs](https://docs.continue.dev/) | 📚 Documentation | Open-source AI code assistant for IDEs |
 | [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) | 🛠️ Tool | Interactive inspector for MCP servers |
 | [Ray Docs](https://docs.ray.io/en/latest/) | 📚 Documentation | Distributed computing framework for AI and Python workloads |
-| [BentoML Docs](https://docs.bentoml.com/en/latest/) | 📚 Documentation | Framework for serving and deploying ML models |
+| [BentoML Docs](https://github.com/bentoml/BentoML) | 📚 Documentation | Framework for serving and deploying ML models |
 | [Goose](https://block.github.io/goose/) | 🛠️ Tool | Local, extensible AI agent by Block |
 | [OpenHands](https://docs.openhands.dev/) | 📚 Documentation | Open platform for software development agents |
 | [GitHub Copilot Docs](https://docs.github.com/en/copilot) | 📚 Documentation | AI pair programmer integrated with GitHub |
@@ -1893,7 +1958,8 @@ flowchart LR
 | [Kubernetes Architecture](https://kubernetes.io/docs/concepts/overview/components/) | ☸️ Diagrams | K8s cluster component visualizations |
 | [PlantUML Guide](https://plantuml.com/guide) | 📖 Guide | Text-based UML and architecture diagrams |
 | [C4 Model](https://c4model.com/) | 📋 Guide | Hierarchical software architecture diagramming approach |
-| [Structurizr Help](https://structurizr.com/help) | 📚 Documentation | C4-based architecture diagrams as code |
+| [Structurizr Docs](https://docs.structurizr.com/) | 📚 Documentation | C4-based architecture diagrams as code |
+| [Structurizr DSL](https://docs.structurizr.com/dsl) | 📚 Documentation | Define C4 models with the Structurizr DSL |
 | [D2 Tour](https://d2lang.com/tour/intro/) | 📖 Guide | Modern diagram-as-code language |
 
 ### 📱 Technology Comparison Charts
@@ -1965,8 +2031,10 @@ flowchart LR
 | [Postman Learning Center](https://learning.postman.com/) | 🎓 Courses | API testing with Postman |
 | [Playwright Docs](https://playwright.dev/docs/intro) | 📚 Documentation | Reliable end-to-end testing for modern web apps |
 | [Playwright Best Practices](https://playwright.dev/docs/best-practices) | 📋 Guide | Reliable selectors, isolation, and assertions |
+| [Writing Playwright Tests](https://playwright.dev/docs/writing-tests) | 📖 Guide | First assertions, locators, and test structure |
 | [Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer) | 🛠️ Tool | Time-travel debugging for failed Playwright runs |
 | [Vitest Guide](https://vitest.dev/guide/) | 📚 Documentation | Fast Vite-native unit testing framework |
+| [Vitest Features](https://vitest.dev/guide/features) | 📚 Documentation | Snapshotting, mocking, coverage, and more |
 | [Why Cypress](https://docs.cypress.io/app/get-started/why-cypress) | 📖 Guide | When and why to use Cypress for E2E testing |
 | [Jest](https://jestjs.io/) | 📚 Documentation | Delightful JavaScript testing framework homepage and docs |
 | [React Testing Library Intro](https://testing-library.com/docs/react-testing-library/intro/) | 📖 Tutorial | Test React components the way users use them |
@@ -1982,6 +2050,7 @@ flowchart LR
 | [Go testing package](https://pkg.go.dev/testing) | 📚 Documentation | Standard library testing support for Go |
 | [Rust Book — Testing](https://doc.rust-lang.org/book/ch11-00-testing.html) | 📖 Tutorial | How to write tests in Rust |
 | [Mock Service Worker](https://mswjs.io/docs) | 📚 Documentation | API mocking by intercepting requests |
+| [MSW Quick Start](https://mswjs.io/docs/quick-start) | 🚀 Quick Start | Mock APIs in browser and Node with MSW |
 | [Cucumber Docs](https://cucumber.io/docs/cucumber/) | 📚 Documentation | Behavior-driven development for executable specifications |
 | [Faker](https://fakerjs.dev/guide/) | 📚 Documentation | Generate massive amounts of fake data |
 | [fast-check](https://fast-check.dev/) | 📚 Documentation | Property-based testing for JavaScript |
@@ -2082,7 +2151,7 @@ flowchart LR
 | [NeetCode](https://neetcode.io/) | 💻 Practice | Curated coding interview roadmap and explanations |
 | [NeetCode Roadmap](https://neetcode.io/roadmap) | 🗺️ Roadmap | Structured coding interview preparation path |
 | [Hello Interview](https://www.hellointerview.com/) | 📖 Guide | Practical system design interview preparation |
-| [Hacker News Jobs](https://news.ycombinator.com/jobs) | 💼 Jobs | Who is hiring posts and startup job board |
+| [HN Who Is Hiring (Algolia)](https://hn.algolia.com/?query=who%20is%20hiring) | 💼 Jobs | Search Hacker News “Who is hiring” threads |
 | [Hashnode](https://hashnode.com/) | 👥 Community | Developer blogging platform and community |
 | [Smashing Magazine](https://www.smashingmagazine.com/) | 📰 Articles | High-quality web design and development articles |
 | [Smashing Magazine Guides](https://www.smashingmagazine.com/guides/) | 📖 Guides | Curated deep-dive guides on web design and development |
@@ -2214,6 +2283,7 @@ flowchart LR
 | [Turborepo Handbook](https://turbo.build/repo/docs/handbook) | 📚 Documentation | High-performance monorepo build system |
 | [Turborepo Docs](https://turborepo.com/docs) | 📚 Documentation | Official Turborepo documentation |
 | [pnpm Motivation](https://pnpm.io/motivation) | 📖 Guide | Why pnpm uses a content-addressable store |
+| [pnpm Workspaces](https://pnpm.io/workspaces) | 📚 Documentation | First-class monorepo workspace support |
 | [npm Workspaces](https://docs.npmjs.com/cli/v10/using-npm/workspaces) | 📚 Documentation | Manage multiple packages in one repo with npm |
 | [Yarn Workspaces](https://yarnpkg.com/features/workspaces) | 📚 Documentation | Install and link packages across a monorepo |
 | [Bun Workspaces](https://bun.sh/docs/install/workspaces) | 📚 Documentation | Workspace support in the Bun package manager |
@@ -2308,6 +2378,13 @@ flowchart LR
 | [Railway Docs](https://docs.railway.com) | ☁️ Platform | Deploy apps, databases, and workers quickly |
 | [Fly.io Docs](https://fly.io/docs/) | ☁️ Platform | Run containers close to your users |
 | [Cloudflare Workers Docs](https://developers.cloudflare.com/workers/) | ☁️ Platform | Serverless compute on Cloudflare's edge |
+| [Cloudflare Workers Guide](https://developers.cloudflare.com/workers/get-started/guide/) | 🚀 Quick Start | Deploy a Hello World Worker |
+| [Cloudflare KV](https://developers.cloudflare.com/kv/) | 📚 Documentation | Global low-latency key-value storage |
+| [Vercel Getting Started](https://vercel.com/docs/getting-started-with-vercel) | 🚀 Quick Start | Deploy frontend and fullstack apps on Vercel |
+| [Fly.io JS Docs](https://fly.io/docs/js/) | 📚 Documentation | Run JavaScript/TypeScript apps on Fly.io |
+| [Railway Services](https://docs.railway.com/guides/services) | 📖 Guide | Deploy and configure Railway services |
+| [Neon Introduction](https://neon.tech/docs/introduction) | 📚 Documentation | Serverless Postgres with branching |
+| [Turso Docs](https://turso.tech/docs) | 📚 Documentation | Edge-hosted SQLite / libSQL platform docs |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | 📚 Documentation | Run AI models on Cloudflare's global network |
 | [Wrangler Docs](https://developers.cloudflare.com/workers/wrangler/) | 📚 Documentation | CLI for developing and deploying Cloudflare Workers |
 | [Miniflare](https://developers.cloudflare.com/workers/testing/miniflare/) | 📚 Documentation | Local simulator for Cloudflare Workers |
@@ -2349,6 +2426,8 @@ flowchart LR
 | [Volta](https://volta.sh/) | 🛠️ Tool | Hassle-free JavaScript tool manager |
 | [fnm](https://github.com/Schniz/fnm) | 🛠️ Tool | Fast Node.js version manager |
 | [uv](https://docs.astral.sh/uv/) | 🛠️ Tool | Extremely fast Python package/project manager |
+| [uv Getting Started](https://docs.astral.sh/uv/getting-started/) | 🚀 Quick Start | Install uv and create a Python project |
+| [Oxc](https://oxc.rs/docs/guide/introduction) | 📚 Documentation | High-performance Rust-based JS/TS toolchain |
 | [Poetry](https://python-poetry.org/docs/) | 📚 Documentation | Python dependency management and packaging |
 | [Just](https://github.com/casey/just) | 🛠️ Tool | Handy command runner (Makefile alternative) |
 | [Task](https://taskfile.dev/) | 📚 Documentation | Task runner / build tool using YAML |
@@ -2358,7 +2437,7 @@ flowchart LR
 | [Dev Containers](https://containers.dev/) | 📚 Documentation | Consistent, reproducible development environments |
 | [GitHub Codespaces](https://docs.github.com/en/codespaces) | 📚 Documentation | Cloud development environments on GitHub |
 | [Gitpod Docs](https://www.gitpod.io/docs) | 📚 Documentation | Automated cloud developer environments |
-| [Devbox](https://www.jetify.com/devbox/docs) | 📚 Documentation | Isolated, reproducible shell environments |
+| [Devbox](https://github.com/jetify-com/devbox) | 📚 Documentation | Isolated, reproducible shell environments (Jetify) |
 | [SDKMAN!](https://sdkman.io/) | 🛠️ Tool | Manage multiple SDKs (Java, Kotlin, Gradle, etc.) |
 | [Tilt Docs](https://docs.tilt.dev/) | 📚 Documentation | Better Kubernetes inner-loop development |
 | [Skaffold Docs](https://skaffold.dev/docs/) | 📚 Documentation | Continuous development for Kubernetes applications |
@@ -2519,7 +2598,7 @@ Build these (or variations) into a portfolio. Prefer shipping and deploying over
 
 | Resource | Type | Description |
 |----------|------|-------------|
-| [Patterns.dev](https://www.patterns.dev/) | 📚 Guide | Rendering, performance, and design patterns for the web |
+| [Rendering on the Web (web.dev)](https://web.dev/articles/rendering-on-the-web) | 📚 Guide | Rendering, performance, and design patterns for the web |
 | [Refactoring Guru](https://refactoring.guru/design-patterns) | 📚 Guide | Visual design-pattern encyclopedia |
 | [Martin Fowler](https://martinfowler.com/) | 📰 Articles | Architecture, refactoring, and enterprise patterns |
 | [C4 Model](https://c4model.com/) | 📋 Guide | Hierarchical software architecture diagrams |

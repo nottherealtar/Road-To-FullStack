@@ -33,7 +33,7 @@
 
 A curated collection of **100% FREE** courses, docs, tutorials, and projects to go from zero → full-stack developer (with DevOps skills). Built for self-taught learners, career switchers, and anyone who wants a clear path without paywalls.
 
-> **Last refreshed:** December 1, 2026 (major refresh) — full link audit (2337 unique URLs; only known hard fail remains DB-Engines SSL from this environment); retargeted broken Patterns.dev/Deno Deploy/ReScript/Laravel Bootcamp/Soda/BentoML/Structurizr/Devbox/HN Jobs URLs in place; added major free batches across React/Next.js App Router, Tailwind v4 + shadcn, Vite/CSS performance, TypeScript modules, Node/Bun/Deno/Hono, Drizzle/Prisma/tRPC, Auth.js/Better Auth/Clerk/Supabase/passkeys, OWASP + SLSA supply-chain, AI SDK/agents + LangChain/LlamaIndex/MCP, Cloudflare/Vercel/Fly/Railway/Neon, Kubernetes Gateway/Helm/Terraform, OpenTelemetry/Prometheus/Grafana, testing tooling, and more 12-factor chapters. Nothing previously listed was removed.
+> **Last refreshed:** December 1, 2026 (usability + practice pass) — **2372** unique URLs audited; improved Start Here / Practice Arena navigation; added high-signal free learn & practice sources (SQL drills, curricula, coding challenges, project lists). Nothing previously listed was removed.
 
 ### Why this repo?
 | | |
@@ -42,25 +42,36 @@ A curated collection of **100% FREE** courses, docs, tutorials, and projects to 
 | 🆓 **Always free** | Every linked resource can be used at no cost |
 | 🧭 **Opinionated paths** | Beginner → Advanced tracks so you are never stuck choosing |
 | 🛠️ **Build, don't only watch** | Projects, labs, and interactive courses included |
+| 🏋️ **Daily practice** | A dedicated Practice Arena for UI, SQL, algorithms, and CLI reps |
 
 ### 🚀 How to use this roadmap
-1. Pick a **[Learning Path](#learning-paths)** that matches your level
-2. Start with **[Start Here](#start-here)** if you want the highest-signal resources first
-3. Dive into any topic from the **Table of Contents** below
-4. Build portfolio projects from **[Hands-on Projects](#hands-on-projects)** as you go
-5. When stuck, use **[Communities & Open Source](#communities--open-source)** for help and real PRs
+1. Skim **[Start Here](#start-here)** for the highest-signal curricula and docs
+2. Jump into the **[Practice Arena](#practice-arena)** daily — learning sticks when you build and solve
+3. Follow a **[Learning Path](#learning-paths)** that matches your level
+4. Use the **Table of Contents** when you need depth on one topic
+5. Ship work from **[Hands-on Projects](#hands-on-projects)** and ask for help in **[Communities](#communities--open-source)**
 
 ### Legend
 | Icon | Meaning |
 |------|---------|
 | 📚 | Documentation / reference |
-| 📖 | Tutorial / article series |
+| 📖 | Tutorial / article / guide |
 | 🎓 | Course / curriculum |
 | 🎮 | Interactive / playground |
-| 💻 | Practice / code / templates |
+| 💻 | Practice / kata / templates |
+| 🏆 | Challenge / contest |
 | 🗺️ | Roadmap / structured path |
 | 🛠️ | Tool |
 | 🎥 | Video |
+
+<p align="center">
+  <a href="#start-here">⭐ Start Here</a> ·
+  <a href="#practice-arena">🏋️ Practice</a> ·
+  <a href="#table-of-contents">📚 Contents</a> ·
+  <a href="#learning-paths">🎯 Paths</a> ·
+  <a href="#hands-on-projects">🛠️ Projects</a> ·
+  <a href="#-algorithms--data-structures">🧮 Algorithms</a>
+</p>
 
 <a id="start-here"></a>
 ## ⭐ Start Here — Highest-Signal Picks
@@ -72,13 +83,16 @@ If you only open a handful of links, open these:
 | 🧭 Full curriculum | [Full Stack Open](https://fullstackopen.com/en/) | University of Helsinki's free modern fullstack course (React, Node, TypeScript, GraphQL, CI) |
 | 🛤️ Structured path | [The Odin Project](https://www.theodinproject.com/) | Project-heavy free curriculum from foundations to fullstack |
 | 🗺️ Visual roadmaps | [roadmap.sh](https://roadmap.sh/) | Interactive role roadmaps (Frontend, Backend, DevOps, AI) |
+| 🗺️ Build projects | [roadmap.sh Projects](https://roadmap.sh/projects) | Guided project briefs matched to roadmap skills |
 | 📘 Language depth | [JavaScript.info](https://javascript.info/) | Best free modern JS tutorial, beginner → advanced |
 | 📘 Types | [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html) | Official TS source of truth |
 | ⚛️ UI framework | [React Docs](https://react.dev/learn) | Official React learning guide |
 | 🟢 Backend | [Node.js Learn](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs) | Official Node learning path |
-| 🗄️ SQL | [SQLBolt](https://sqlbolt.com/) | Fast interactive SQL practice |
+| 🗄️ SQL practice | [SQLBolt](https://sqlbolt.com/) | Fast interactive SQL drills |
+| 🎨 UI practice | [Frontend Mentor](https://www.frontendmentor.io/) | Real designs → real portfolio pieces |
+| 🧠 Code practice | [Exercism](https://exercism.org/) | Mentored exercises in JS/TS/Python and more |
 | 🐳 Containers | [Docker Get Started](https://docs.docker.com/get-started/) | Official Docker hands-on |
-| 🎓 CS foundation | [CS50x](https://cs50.harvard.edu/x/) | Harvard's free intro CS course |
+| 🎓 CS foundation | [CS50x](https://cs50.harvard.edu/x/2025/) | Harvard's free intro CS course (current term) |
 
 ```mermaid
 flowchart LR
@@ -94,6 +108,27 @@ flowchart LR
   H --> I[Cloud Deploy]
   I --> J[System Design + Career]
 ```
+
+
+<a id="practice-arena"></a>
+## 🏋️ Practice Arena — Learn by doing
+
+Use this section when you want **reps**, not more reading. Aim for a little practice every day.
+
+| Track | Best free practice | What you’ll get better at |
+|-------|--------------------|---------------------------|
+| 🎨 Frontend UI | [Frontend Mentor](https://www.frontendmentor.io/) · [Frontend Practice](https://www.frontendpractice.com/) · [JavaScript30](https://javascript30.com/) | Layout, responsive CSS, pixel-accurate builds |
+| 📘 JavaScript / TS | [Exercism JS](https://exercism.org/tracks/javascript) · [Exercism TS](https://exercism.org/tracks/typescript) · [Codewars JS](https://www.codewars.com/kata/search/javascript) | Language fluency, kata, mentored feedback |
+| ⚛️ React / Next | [React Tic-Tac-Toe](https://react.dev/learn/tutorial-tic-tac-toe) · [Next.js Dashboard App](https://nextjs.org/learn/dashboard-app) · [Scrimba React](https://scrimba.com/learn/learnreact) | Components, state, fullstack app structure |
+| 🗄️ SQL | [SQLBolt](https://sqlbolt.com/) · [SQLZoo](https://sqlzoo.net/) · [PGExercises](https://pgexercises.com/) · [SQL Murder Mystery](https://mystery.knightlab.com/) | Queries, joins, window thinking, Postgres |
+| 🧮 Algorithms | [NeetCode](https://neetcode.io/) · [Advent of Code](https://adventofcode.com/2024) · [CodinGame](https://www.codingame.com/start) | Problem solving under constraints |
+| 🐧 CLI / Linux | [Command Challenge](https://cmdchallenge.com/) · [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) | Shell fluency and practical Linux |
+| 🔤 Regex | [RegexOne](https://regexone.com/) · [Regex Crossword](https://regexcrossword.com/) · [Regex101](https://regex101.com/) | Pattern matching you’ll actually use |
+| 🧩 Project ideas | [App Ideas](https://github.com/florinpop17/app-ideas) · [roadmap.sh Projects](https://roadmap.sh/projects) · [Project-Based Learning](https://github.com/practical-tutorials/project-based-learning) | Portfolio-ready builds with clear goals |
+| 🐍 Python | [Exercism Python](https://exercism.org/tracks/python) · [NodeSchool](https://nodeschool.io/) workshops for Node | Language drills + workshop-style learning |
+| 📊 SQL interviews | [DataLemur](https://datalemur.com/) · [HackerRank SQL](https://www.hackerrank.com/domains/sql) · [W3Schools SQL Exercises](https://www.w3schools.com/sql/sql_exercises.asp) | Interview-style query practice |
+
+> Tip: pair **one curriculum lesson** with **one practice item** from this table. Reading alone rarely sticks.
 
 <a id="table-of-contents"></a>
 ## 📚 Table of Contents
@@ -187,6 +222,7 @@ flowchart LR
   - [<img src="https://img.shields.io/badge/Free%20Services-FF6B35?style=flat&logo=freecodecampfire&logoColor=white" /> Free Development Services](#-free-development-services)
 
 ### 🧩 **Practice, A11y & Community**
+- [<img src="https://img.shields.io/badge/Practice-0EA5E9?style=flat&logo=codewars&logoColor=white" /> Practice Arena](#practice-arena)
 - [<img src="https://img.shields.io/badge/Projects-FF5722?style=flat&logo=github&logoColor=white" /> Hands-on Projects](#hands-on-projects)
 - [<img src="https://img.shields.io/badge/a11y-005A9C?style=flat" /> Accessibility](#accessibility)
 - [<img src="https://img.shields.io/badge/HTTP-8A2BE2?style=flat" /> Browser & Networking](#browser--networking)
@@ -233,6 +269,7 @@ flowchart LR
 | [CSS Custom Properties (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) | 📚 Documentation | Using CSS variables effectively |
 | [Josh Comeau — Interactive Flexbox](https://www.joshwcomeau.com/css/interactive-guide-to-flexbox/) | 🎮 Interactive | Exceptional visual Flexbox deep dive |
 | [Frontend Mentor](https://www.frontendmentor.io/) | 💻 Practice | Real UI challenges to build your portfolio |
+| [Frontend Practice](https://www.frontendpractice.com/) | 💻 Practice | Recreate real marketing sites for portfolio practice |
 | [Can I Use](https://www.caniuse.com/) | 🛠️ Tool | Browser support tables for web features |
 | [CSS Tricks — Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) | 📋 Guide | The classic Flexbox reference |
 | [CSS Tricks — Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) | 📋 Guide | The classic CSS Grid reference |
@@ -310,6 +347,13 @@ flowchart LR
 | [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) | 📚 Book Series | Deep dive into JavaScript concepts |
 | [30 Days of JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | 🏆 Challenge | 30-day JavaScript programming challenge |
 | [JavaScript30](https://javascript30.com/) | 🎓 Course | 30 free vanilla JS build projects by Wes Bos |
+| [JavaScript.info — First steps](https://javascript.info/first-steps) | 📖 Tutorial | Foundations module of JavaScript.info |
+| [JavaScript.info — Objects](https://javascript.info/object-basics) | 📖 Tutorial | Objects, methods, and `this` |
+| [JavaScript.info — Data types](https://javascript.info/data-types) | 📖 Tutorial | Arrays, maps, dates, JSON, and more |
+| [Exercism JavaScript](https://exercism.org/tracks/javascript) | 💻 Practice | Mentored JavaScript exercises |
+| [Exercism TypeScript](https://exercism.org/tracks/typescript) | 💻 Practice | Mentored TypeScript exercises |
+| [Codewars JavaScript](https://www.codewars.com/kata/search/javascript) | 💻 Practice | JS kata sorted by difficulty |
+| [NodeSchool](https://nodeschool.io/) | 🎮 Workshops | Open-source Node.js workshoppers |
 | [web.dev Learn JavaScript](https://web.dev/learn/javascript) | 🎓 Course | Modern JavaScript course by Google |
 | [Rendering on the Web (web.dev)](https://web.dev/articles/rendering-on-the-web) | 📚 Guide | SSR, CSR, static, and progressive rendering patterns |
 | [Next.js Composition Patterns](https://nextjs.org/docs/app/building-your-application/rendering/composition-patterns) | 📖 Guide | Server/Client Component composition patterns |
@@ -345,6 +389,10 @@ flowchart LR
 |----------|------|-------------|
 | [React Official Docs](https://react.dev/learn) | 📖 Tutorial | Official React learning guide (react.dev) |
 | [Thinking in React](https://react.dev/learn/thinking-in-react) | 📖 Tutorial | Official mental model for building React UIs |
+| [React Tic-Tac-Toe Tutorial](https://react.dev/learn/tutorial-tic-tac-toe) | 🎮 Interactive | Official hands-on React tutorial |
+| [Scrimba Learn React](https://scrimba.com/learn/learnreact) | 🎓 Course | Interactive free React course |
+| [Scrimba Frontend Path](https://scrimba.com/learn/frontend) | 🎓 Course | Interactive frontend career path (free lessons) |
+| [Next.js Dashboard App](https://nextjs.org/learn/dashboard-app) | 🎓 Course | Build a fullstack dashboard with the App Router |
 | [Managing State](https://react.dev/learn/managing-state) | 📖 Tutorial | Official guide to React state management patterns |
 | [Escape Hatches](https://react.dev/learn/escape-hatches) | 📖 Tutorial | Effects, refs, and when to step outside React |
 | [You Might Not Need an Effect](https://react.dev/learn/you-might-not-need-an-effect) | 📖 Guide | When Effects are unnecessary and what to do instead |
@@ -810,6 +858,14 @@ flowchart LR
 | [MySQL Tutorial](https://dev.mysql.com/doc/mysql-tutorial-excerpt/8.0/en/) | 📖 Tutorial | Official MySQL tutorial |
 | [MySQL Getting Started](https://dev.mysql.com/doc/refman/8.4/en/tutorial.html) | 📖 Tutorial | Official MySQL reference manual tutorial (companion to excerpt) |
 | [SQLBolt](https://sqlbolt.com/) | 🎮 Interactive Lessons | Learn SQL with interactive exercises |
+| [SQLZoo](https://sqlzoo.net/) | 🎮 Interactive | Classic SQL tutorial with assessable exercises |
+| [PostgreSQL Exercises](https://pgexercises.com/) | 🎮 Interactive | Deep Postgres practice (joins, window functions, and more) |
+| [SQL Murder Mystery](https://mystery.knightlab.com/) | 🏆 Challenge | Solve a murder mystery using SQL |
+| [SQL Murder Mystery (GitHub)](https://github.com/NUKnightLab/sql-mysteries) | 💻 Practice | Self-hosted version of the SQL mystery |
+| [Postgres Getting Started](https://www.postgresqltutorial.com/postgresql-getting-started/) | 📖 Tutorial | Practical Postgres getting-started path |
+| [DataLemur](https://datalemur.com/) | 💻 Practice | SQL interview questions used by real companies |
+| [HackerRank SQL](https://www.hackerrank.com/domains/sql) | 💻 Practice | Progressive SQL challenges |
+| [W3Schools SQL Exercises](https://www.w3schools.com/sql/sql_exercises.asp) | 💻 Practice | Quick SQL exercise sets |
 | [Select Star SQL](https://selectstarsql.com/) | 🎮 Interactive | Free interactive SQL textbook with murder-mystery style lessons |
 | [TSQL Tutorial](https://www.tsql.info/) | 📖 Tutorial | Complete T-SQL (Transact-SQL) tutorial |
 | [Microsoft SQL Server Learning](https://learn.microsoft.com/en-us/sql/sql-server/) | 📚 Documentation | Official SQL Server documentation |
@@ -2182,6 +2238,11 @@ flowchart LR
 | [Firefox Source Docs](https://firefox-source-docs.mozilla.org/) | 📚 Documentation | Documentation for Firefox and Mozilla platform |
 | [Exercism](https://exercism.org/) | 💻 Practice | Mentored coding practice across dozens of languages |
 | [Advent of Code](https://adventofcode.com/) | 🏆 Challenge | Seasonal algorithmic puzzles loved by developers |
+| [Advent of Code 2024](https://adventofcode.com/2024) | 🏆 Challenge | Latest Advent of Code puzzle season |
+| [CodinGame](https://www.codingame.com/start) | 🎮 Interactive | Learn programming through games and contests |
+| [Command Challenge](https://cmdchallenge.com/) | 🎮 Interactive | One-page Unix command-line drills |
+| [Regex Crossword](https://regexcrossword.com/) | 🏆 Challenge | Learn regular expressions via crossword puzzles |
+| [Exercism Python](https://exercism.org/tracks/python) | 💻 Practice | Mentored Python exercises |
 
 ## <img src="https://img.shields.io/badge/CMS-F03E2F?style=for-the-badge&logo=sanity&logoColor=white" /> Content Management
 
@@ -2481,6 +2542,7 @@ Build these (or variations) into a portfolio. Prefer shipping and deploying over
 |----------|------|-------------|
 | [Project-Based Learning](https://github.com/practical-tutorials/project-based-learning) | 📋 Repository | Massive list of project-based tutorials by language |
 | [Frontend Mentor](https://www.frontendmentor.io/) | 💻 Practice | Production-like UI challenges with designs |
+| [App Ideas Collection](https://github.com/florinpop17/app-ideas) | 📋 Repository | Tiered app ideas from beginner to advanced |
 | [JavaScript30](https://javascript30.com/) | 🎓 Course | 30 mini-projects in vanilla JavaScript |
 | [The Odin Project](https://www.theodinproject.com/) | 🎓 Curriculum | Curriculum built around real portfolio projects |
 | [Full Stack Open](https://fullstackopen.com/en/) | 🎓 Course | Course exercises that produce real fullstack apps |
@@ -2835,12 +2897,27 @@ Build these (or variations) into a portfolio. Prefer shipping and deploying over
 | Quality Assurance | [Start](https://www.freecodecamp.org/learn/quality-assurance/) |
 | Information Security | [Start](https://www.freecodecamp.org/learn/information-security/) |
 
+### 📚 More excellent free curricula
+| Curriculum | Focus |
+|------------|-------|
+| [Full Stack Open — Part 0](https://fullstackopen.com/en/part0) | Fundamentals before diving into React/Node |
+| [MDN Learn Web Development — Core](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core) | Structured HTML/CSS/JS core modules |
+| [web.dev Learn HTML](https://web.dev/learn/html) · [CSS](https://web.dev/learn/css) · [JavaScript](https://web.dev/learn/javascript) | Modern web platform courses from Google |
+| [Microsoft Web Development 101](https://learn.microsoft.com/en-us/training/paths/web-development-101/) | Beginner web path on Microsoft Learn |
+| [Khan Academy Computer Programming](https://www.khanacademy.org/computing/computer-programming) | Gentle, interactive programming intro |
+| [CS50x 2025](https://cs50.harvard.edu/x/2025/) | Current Harvard CS50x term |
+| [CS50 Web](https://cs50.harvard.edu/web/2020/) | Web programming with Python and JavaScript |
+| [edX Computer Programming](https://www.edx.org/learn/computer-programming) | Free/audit programming courses from universities |
+
 ### ✅ First Week Checklist (absolute beginners)
-- [ ] Complete [MDN Learn HTML/CSS basics](https://developer.mozilla.org/en-US/docs/Learn_web_development) intro modules
+- [ ] Complete [MDN Learn Web Development — Core](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core) intro modules
 - [ ] Finish 3 games: [Flexbox Froggy](https://flexboxfroggy.com/), [Grid Garden](https://cssgridgarden.com/), and a [Frontend Mentor](https://www.frontendmentor.io/) newbie challenge
-- [ ] Read the first chapters of [JavaScript.info](https://javascript.info/)
+- [ ] Read [JavaScript.info — First steps](https://javascript.info/first-steps)
+- [ ] Solve 5 [SQLBolt](https://sqlbolt.com/) lessons (or the [SQL Murder Mystery](https://mystery.knightlab.com/) intro)
+- [ ] Complete one [Exercism JavaScript](https://exercism.org/tracks/javascript) exercise
 - [ ] Create a GitHub account and finish [GitHub Skills](https://skills.github.com/)
 - [ ] Deploy a static page to [Vercel](https://vercel.com/docs) or [Netlify](https://docs.netlify.com/)
+- [ ] Pick your next project from [roadmap.sh Projects](https://roadmap.sh/projects) or [App Ideas](https://github.com/florinpop17/app-ideas)
 
 ## 🤝 Contributing
 Feel free to contribute by adding more free resources! Please ensure all resources are:
@@ -2856,6 +2933,7 @@ Feel free to contribute by adding more free resources! Please ensure all resourc
 
 <p align="center">
   <a href="#start-here">⭐ Start Here</a> ·
+  <a href="#practice-arena">🏋️ Practice</a> ·
   <a href="#table-of-contents">📚 Contents</a> ·
   <a href="#learning-paths">🎯 Paths</a> ·
   <a href="#hands-on-projects">🛠️ Projects</a>
